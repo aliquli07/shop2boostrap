@@ -1,0 +1,29 @@
+.product-card {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.product-image {
+  height: 260px;
+  object-fit: cover;
+  background-color: #e9ecef;
+}
+
+.form-control,
+.form-select,
+.btn,
+.card {
+  border-radius: 8px;
+}
+
+.catalog .form-control,
+.catalog .form-select {
+  min-width: 220px;
+}
+
+@media (max-width: 575.98px) {
+  .catalog .form-control,
+  .catalog .form-select {
+    min-width: 100%;
+  }
+}
